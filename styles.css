@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #181825;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #89b4fa;
+}
+
+.navbar a {
+    color: #cdd6f4;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.navbar a:hover {
+    color: #89b4fa;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #89b4fa;
+    margin-bottom: 12px;
+}
+
+.tarjeta {
+    background-color: #313244;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 30px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b4befe;
+}
+
+#mensaje {
+    margin-top: 15px;
+    color: #a6e3a1;
+    font-weight: bold;
+}
