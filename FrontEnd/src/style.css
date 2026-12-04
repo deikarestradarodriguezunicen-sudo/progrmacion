@@ -1,0 +1,112 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  color: #e2e8f0;
+  background-color: #0f172a;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #f8fafc;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.form-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid #3b82f6;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  background: #334155;
+  border: 1px solid #475569;
+  color: white;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.incident-card {
+  background: #1e293b;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 10px solid transparent;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.incident-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+}
+
+.risk-critico { border-left-color: #dc2626; }
+.risk-alto { border-left-color: #ea580c; }
+.risk-medio { border-left-color: #ca8a04; }
+.risk-bajo { border-left-color: #16a34a; }
+
+.bg-critico { background-color: #dc2626; }
+.bg-alto { background-color: #ea580c; }
+.bg-medio { background-color: #ca8a04; }
+.bg-bajo { background-color: #16a34a; }
+
+.recommendation-box {
+  background: #0f172a;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+  font-style: italic;
+  color: #94a3b8;
+}
+
+.decision-form {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #334155;
+}
